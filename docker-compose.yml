@@ -1,0 +1,38 @@
+version: "3.9"
+services:
+  api:
+    build: .
+    container_name: churn_api
+    ports:
+      - "8000:8000"
+    environment:
+      - PYTHONPATH=/app
+    env_file:
+      - .env
+    volumes:
+      - ./:/app
+    command: uvicorn app.api.main:app --host 0.0.0.0 --port 8000 --reload
+
+  dashboard:
+    build: .
+    container_name: churn_dashboard
+    ports:
+      - "8501:8501"
+    environment:
+      - PYTHONPATH=/app
+    env_file:
+      - .env
+    volumes:
+      - ./:/app
+    command: streamlit run dashboard/streamlit_app.py --server.port 8501 --server.address 0.0.0.0
+
+  mlflow:
+    build: .
+    container_name: churn_mlflow
+    ports:
+      - "5001:5000"
+    environment:
+      - PYTHONPATH=/app
+    volumes:
+      - ./:/app
+    command: mlflow ui --backend-store-uri file:/app/artifacts/mlruns --host 0.0.0.0 --port 5000

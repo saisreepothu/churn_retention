@@ -1,0 +1,6 @@
+artifact_location: file:///Users/saisree/Developer/churn_retention/artifacts/mlruns/408024294818534380
+creation_time: 1773000802608
+experiment_id: '408024294818534380'
+last_update_time: 1773000802608
+lifecycle_stage: active
+name: churn_retention_engine

@@ -1,0 +1,2 @@
+n_customers,start_date,end_date,target_churn_rate,noise_level,missingness_rate,duplicate_rate,random_seed
+8000,2023-01-01,2026-01-01,0.22,0.08,0.03,0.01,42

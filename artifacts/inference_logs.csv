@@ -1,0 +1,11 @@
+timestamp,customer_id,churn_probability,segment,action
+2026-03-08T22:59:20.259285,C100000,0.6423507531483968,Growth Cluster 0,proactive_support_outreach
+2026-03-08T23:00:30.677236,C100003,0.5418672263622284,Support-Heavy Churn Risk,proactive_support_outreach
+2026-03-08T23:00:34.815997,C100006,0.4677981336911519,Growth Cluster 4,targeted_discount_credit
+2026-03-10T04:18:07.767133,C100006,0.4677981336911519,Growth Cluster 4,targeted_discount_credit
+2026-03-10T04:18:08.925800,C100006,0.4677981336911519,Growth Cluster 4,targeted_discount_credit
+2026-03-10T04:18:12.226901,C100006,0.4677981336911519,Growth Cluster 4,targeted_discount_credit
+2026-03-10T04:18:13.790557,C100006,0.4677981336911519,Growth Cluster 4,targeted_discount_credit
+2026-03-10T04:18:14.742681,C100006,0.4677981336911519,Growth Cluster 4,targeted_discount_credit
+2026-03-10T04:18:18.325898,C100000,0.6423507531483968,Growth Cluster 0,proactive_support_outreach
+2026-03-10T04:22:56.719116,C100000,0.6423507531483968,Growth Cluster 0,proactive_support_outreach

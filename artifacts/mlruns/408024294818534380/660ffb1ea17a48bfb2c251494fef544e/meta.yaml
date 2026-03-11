@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/saisree/Developer/churn_retention/artifacts/mlruns/408024294818534380/660ffb1ea17a48bfb2c251494fef544e/artifacts
+end_time: 1773000802691
+entry_point_name: ''
+experiment_id: '408024294818534380'
+lifecycle_stage: active
+run_id: 660ffb1ea17a48bfb2c251494fef544e
+run_name: churn_training
+run_uuid: 660ffb1ea17a48bfb2c251494fef544e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1773000802673
+status: 4
+tags: []
+user_id: saisree
